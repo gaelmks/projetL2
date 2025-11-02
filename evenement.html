@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation Événement | Maquillage & Moi</title>
+  <link rel="stylesheet" href="evenement.css">
+  <script src="evenement.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Maquillage & Moi</h1>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Réserver un maquillage événementiel</h2>
+    <p>Mariage, shooting ou soirée spéciale : offrez-vous un look inoubliable.</p>
+  </section>
+
+  <section class="reservation-form">
+    <form id="formulairevenement" action="evenement.php" method="POST">
+      <label for="nom">Nom complet :</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="email">Adresse e-mail :</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="evenement">Type d’événement :</label>
+      <input type="text" id="evenement" name="type_service" required>
+
+      <label for="lieu">Lieu :</label>
+      <select id="lieu" name="lieu" required onchange="gererLieu()">
+        <option value="">-- Sélectionnez un lieu --</option>
+        <option value="Maquillage & Moi">Maquillage & Moi</option>
+        <option value="autre">Autre lieu</option>
+      </select>
+
+      <div id="adressesl" style="display: none;">
+        <label for="adresse">Adresse complète :</label>
+        <input type="text" id="adresse" name="adresse">
+      </div>
+
+      <label for="date">Date souhaitée :</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="message">Message :</label>
+      <textarea id="message" name="message" rows="4" placeholder="Indiquez ici l'horaire, le nombre de personnes, etc."></textarea>
+
+      <button type="submit">Envoyer la demande</button>
+    </form>
+  </section>
+  <footer>
+     <div class="footer-content">
+      <div class="footer-left">
+        <h3>Maquillage & Moi</h3>
+        <p>Beauté naturelle, conseils personnalisés, et passion au rendez-vous.</p>
+      </div>
+      <div class="footer-middle">
+        <h4>Contact</h4>
+        <p>Email : contact@maquillageetmoi.com</p>
+        <p>Tél : +243 81 350 71 74</p>
+      </div>
+      <div class="footer-right">
+        <a href="https://wa.me/243813507174"><i class="fab fa-whatsapp"></i> WhatsApp</a><br/>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Maquillage & Moi. Tous droits réservés.
+    </div>
+  </footer>
+</body>
+</html>

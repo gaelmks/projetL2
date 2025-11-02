@@ -1,0 +1,121 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #fffafc;
+  color: #333;
+}
+
+header {
+  background-color: #f7d4dc;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: #c2185b;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav ul li a.active, nav ul li a:hover {
+  color: #c2185b;
+}
+
+.hero {
+  background-color: #ffeef3;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #c2185b;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.contact-infos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 2rem;
+}
+
+.contact-box {
+  flex: 1 1 220px;
+  background-color: #ffe5ec;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.contact-box:hover {
+  transform: translateY(-5px);
+}
+
+.contact-box i {
+  font-size: 2rem;
+  color: #c2185b;
+  margin-bottom: 0.8rem;
+}
+
+.contact-box h3 {
+  color: #c2185b;
+  margin-bottom: 0.5rem;
+}
+
+.contact-box p a {
+  color: #333;
+  text-decoration: none;
+}
+
+.contact-box p a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #f7d4dc;
+  color: #333;
+  padding: 2rem 2rem 1rem;
+  margin-top: 3rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-content h3, .footer-content h4 {
+  color: #c2185b;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
